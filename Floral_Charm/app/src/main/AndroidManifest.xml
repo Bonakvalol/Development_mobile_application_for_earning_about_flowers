@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.FloralCharm"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.FloralCharm">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Новая активность для пустых состояний -->
+        <activity
+            android:name=".EmptyStateActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FloralCharm" />
+
+        <!-- Активность для тестирования -->
+        <activity
+            android:name=".FlowerTestActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FloralCharm" />
+
+        <!-- Активность для результатов теста -->
+        <activity
+            android:name=".TestResultsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FloralCharm" />
+
+    </application>
+
+</manifest>
